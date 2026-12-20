@@ -71,6 +71,8 @@ En la columna derecha de tu tarjeta verás el apartado **`Labels`**. Al hacer cl
 2. En el campo **Equipo**, escribe quiénes participáis (con `@usuario` o solo con el nombre de pila).
 3. En la columna derecha de la tarjeta, pulsa **`Assignees`** y marca a todas las personas del equipo (admite hasta 10). Así os llegarán avisos cuando alguien comente o eche una mano.
 
+![Cómo participar en equipo en 3 pasos](como-participar-en-equipo.jpg)
+
 ---
 
 ## 6. Cómo ayudar a otras personas (aunque estés empezando)
