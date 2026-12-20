@@ -39,6 +39,8 @@ No hace falta crear cuentas nuevas ni saber herramientas raras para trabajar en 
 3. En la columna derecha de la tarjeta, dentro de **Assignees**, marca a todas las personas del equipo (admite hasta 10) para que les lleguen los avisos cuando alguien comente o ayude.
 4. Podéis repartir papeles sencillos: diseño o textos, parte interactiva, pruebas o subir capturas.
 
+![Cómo trabajar en equipo en 4 pasos](como-trabajar-en-equipo.jpg)
+
 ## Cómo ver en qué punto está cada proyecto
 
 - **Etapa general**: la marca la pegatina de estado (`estado: comenzado`, `estado: en-curso` o `estado: finalizado`).
