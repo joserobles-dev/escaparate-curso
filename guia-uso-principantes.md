@@ -84,6 +84,8 @@ No hace falta saber programar para ser súper útil en este tablón:
 - **Dar una pista en `ayuda: desbloqueo`**: si la persona marcó que prefiere una pista, dale una orientación breve para que pueda descubrir el arreglo por su cuenta.
 - **Cerrar un atasco cuando se resuelve**: si la tarjeta era tuya y ya funciona, quita `ayuda: desbloqueo`, deja `estado: en-curso` y escribe en una línea qué era lo que fallaba. Esa frase ayudará a la siguiente persona que tropiece con lo mismo.
 
+![Cómo ayudar a otras personas aunque estés empezando](como-ayudar-otras-personas.jpg)
+
 ---
 
 ## 7. Si te da vergüenza o no te apetece publicar con tu nombre
