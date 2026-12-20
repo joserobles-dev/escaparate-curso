@@ -17,6 +17,8 @@ Piensa en este sitio como un corcho de clase con tarjetas. Cada tarjeta es un pr
 
 Si quieres ver todas las tarjetas colocadas en tres columnas (**Comenzado**, **En curso** y **Finalizado**), entra en la pestaña **Projects** → **Tablón del curso**.
 
+![Cómo funciona el tablón en palabras normales](como-funciona-tablon.jpg)
+
 ## Qué significan las etiquetas de colores
 
 Cada tarjeta lleva una o varias pegatinas para que se sepa al instante qué busca esa persona o equipo:
