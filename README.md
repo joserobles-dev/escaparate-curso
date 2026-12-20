@@ -4,6 +4,8 @@ Este es un tablón compartido para enseñar lo que estamos creando, formar equip
 
 > **¿Primera vez en GitHub o no programas?** Empieza por la **[guía paso a paso desde cero](guia-uso-principantes.md)**, pensada para entender cada botón sin tecnicismos.
 
+![Cómo usar el tablón del curso en 4 pasos](como-usar-tablon.png)
+
 ## Cómo funciona (en palabras normales)
 
 Piensa en este sitio como un corcho de clase con tarjetas. Cada tarjeta es un proyecto o una prueba:
