@@ -2,14 +2,18 @@
 
 Este es un tablón compartido para enseñar lo que estamos creando, formar equipos, pedir una mano cuando algo se atasca y celebrar avances pequeños. **No hace falta saber programar bien ni tener nada terminado para participar.**
 
+> **¿Primera vez en GitHub o no programas?** Empieza por la **[guía paso a paso desde cero](guia-uso-principantes.md)**, pensada para entender cada botón sin tecnicismos.
+
 ## Cómo funciona (en palabras normales)
 
 Piensa en este sitio como un corcho de clase con tarjetas. Cada tarjeta es un proyecto o una prueba:
 
 1. Entra en la pestaña **Issues** (arriba a la izquierda).
-2. Pulsa el botón verde **New issue**.
+2. Pulsa el botón verde **New issue** y elige **Compartir proyecto, avance o atasco** (**Get started**).
 3. Rellena las casillas con tus palabras. Puedes arrastrar una foto o captura de pantalla desde tu ordenador o móvil; no hace falta subir archivos de código.
 4. Pulsa **Create** (o **Submit new issue**) para colgar tu tarjeta en el corcho.
+
+Si quieres ver todas las tarjetas colocadas en tres columnas (**Comenzado**, **En curso** y **Finalizado**), entra en la pestaña **Projects** → **Tablón del curso**.
 
 ## Qué significan las etiquetas de colores
 
