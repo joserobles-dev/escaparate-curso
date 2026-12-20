@@ -1,0 +1,75 @@
+name: Compartir proyecto, avance o atasco
+description: Cuenta en qué estás trabajando (solo o en equipo) y elige cómo podemos ayudarte.
+title: "[Proyecto] "
+labels: ["estado: comenzado"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        No hace falta tener nada terminado ni subir código. Puedes arrastrar capturas o fotos en cualquiera de los cuadros grandes.
+
+  - type: input
+    id: equipo
+    attributes:
+      label: Equipo (opcional)
+      description: Si trabajáis en grupo, poned vuestros @usuarios o nombres de pila y marcaos después en Assignees (columna derecha).
+      placeholder: "Ej. Equipo: @ana, @luis y @marta"
+
+  - type: textarea
+    id: resumen
+    attributes:
+      label: ¿Qué hace en dos líneas?
+      description: Explícalo con palabras normales para que lo entienda cualquiera.
+      placeholder: Ej. Una página sencilla para apuntar gastos compartidos de un viaje.
+    validations:
+      required: true
+
+  - type: textarea
+    id: progreso
+    attributes:
+      label: Punto actual del proyecto (marca las casillas que ya tengas)
+      value: |
+        - [ ] Idea y boceto listos (25 %)
+        - [ ] Primera pantalla visible (50 %)
+        - [ ] Funciones principales en marcha (75 %)
+        - [ ] Probado y listo para enseñar (100 %)
+
+  - type: input
+    id: enlace
+    attributes:
+      label: Enlace de prueba o vídeo corto (opcional)
+      placeholder: Demo web, vídeo de 30 segundos o déjalo vacío y arrastra una captura abajo.
+
+  - type: checkboxes
+    id: ayuda
+    attributes:
+      label: ¿Cómo te podemos ayudar ahora mismo?
+      description: Después de publicar, añade también las pegatinas correspondientes en Labels (columna derecha).
+      options:
+        - label: Probarlo y avisar si algo falla o no se entiende
+        - label: Dar sugerencias de aspecto, textos o uso
+        - label: Compartirlo fuera de clase
+        - label: Ayudar a desbloquear un fallo concreto
+        - label: Solo enseñar el avance (sin correcciones ni críticas)
+
+  - type: input
+    id: pregunta
+    attributes:
+      label: Una pregunta concreta para quien lo mire (opcional)
+      placeholder: "Ej. ¿Se entiende bien el botón de enviar desde el móvil?"
+
+  - type: textarea
+    id: bloqueo
+    attributes:
+      label: Si estás atascado, rellena estas 3 líneas (opcional)
+      placeholder: |
+        Qué intentaba hacer:
+        Qué ocurre en realidad (mensaje de error o captura):
+        Qué he probado ya:
+
+  - type: checkboxes
+    id: estilo_ayuda
+    attributes:
+      label: Preferencia si pides desbloqueo (opcional)
+      options:
+        - label: Prefiero una pista corta antes que el código ya resuelto
