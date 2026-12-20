@@ -44,6 +44,8 @@ Vale cualquier cosa: un boceto en papel fotografiado con el móvil, una pantalla
    - **Si estás atascado, rellena estas 3 líneas (opcional)**: úsalo solo cuando algo te frene. Puedes marcar la casilla de abajo si prefieres una **pista corta** en vez de que te lo den hecho.
 6. Pulsa el botón verde **`Create`** abajo a la derecha. ¡Ya está colgada tu tarjeta!
 
+![Cómo colgar tu primera tarjeta en 2 minutos](como-colgar-primera-tarjeta.jpg)
+
 ---
 
 ## 4. Qué significan las pegatinas de colores (`Labels`)
