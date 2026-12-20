@@ -50,6 +50,8 @@ No hace falta crear cuentas nuevas ni saber herramientas raras para trabajar en 
   - [ ] Funciones principales en marcha (75 %)
   - [ ] Probado y listo para enseñar (100 %)
 
+![Cómo ver en qué punto está cada proyecto](como-ver-progreso.jpg)
+
 ## Normas para que todo el mundo se sienta cómodo
 
 - **Se puede enseñar a medias**: una pantalla fea o una idea sin acabar valen igual que un proyecto completo.
