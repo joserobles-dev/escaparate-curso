@@ -46,6 +46,10 @@ Vale cualquier cosa: un boceto en papel fotografiado con el móvil, una pantalla
 
 ![Cómo colgar tu primera tarjeta en 2 minutos](como-colgar-primera-tarjeta.jpg)
 
+![Qué es una Issue / tarjeta de nuestro sistema](issuetarjeta.jpg)
+
+![Qué es un Issue para Github](issuegithub.jpg)
+
 ---
 
 ## 4. Qué significan las pegatinas de colores (`Labels`)
