@@ -18,6 +18,8 @@ Piensa en este sitio como un corcho de clase con tarjetas. Cada tarjeta es un pr
 Si quieres ver todas las tarjetas colocadas en tres columnas (**Comenzado**, **En curso** y **Finalizado**), entra en la pestaña **Projects** → **Tablón del curso**.
 
 ![Cómo funciona el tablón en palabras normales](como-funciona-tablon.jpg)
+![Qué es un Issue y que tiene que ver con nuestras tarjetas](issuetarjeta.jpg)
+![Qué es una Issue para Github](issuegithub.jpg)
 
 ## Qué significan las etiquetas de colores
 
